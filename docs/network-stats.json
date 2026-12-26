@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-26T01:29:40.364984+00:00",
+  "updated_at": "2026-12-26T07:45:46.357011+00:00",
   "chains": [
     "base",
     "solana"
   ],
   "source": "coinbase facilitators (base via blockscout) + x402 facilitators (solana via rpc)",
   "facilitators": {
-    "base": 12,
+    "base": 1,
     "solana": 4
   },
   "note": "Base = Coinbase facilitators via Blockscout; Solana = known x402 facilitators via public RPC (best-effort, rate-limited, smaller sample). A floor, not a census. Rates are trailing, dedup by settlement id.",
   "run": {
     "scanned_tx_base": 0,
-    "scanned_tx_solana": 15,
-    "legs_seen": 14,
-    "new_settlements": 14,
-    "buffer_size": 823
+    "scanned_tx_solana": 0,
+    "legs_seen": 0,
+    "new_settlements": 0,
+    "buffer_size": 821
   },
   "derived": {
     "volume_24h_usdc": 0.036,
     "settlements_24h": 14,
     "unique_agents_24h": 1,
     "unique_sellers_24h": 1,
-    "volume_7d_usdc": 234.0155,
-    "settlements_7d": 413,
-    "unique_agents_7d": 46,
-    "unique_sellers_7d": 20,
+    "volume_7d_usdc": 233.8485,
+    "settlements_7d": 383,
+    "unique_agents_7d": 45,
+    "unique_sellers_7d": 19,
     "named_pct_7d": 0.6,
     "observed_span_days": 7.0,
-    "rate_per_day_usdc": 33.4308,
-    "rate_per_day_settlements": 59.0,
+    "rate_per_day_usdc": 33.4069,
+    "rate_per_day_settlements": 54.71,
     "by_chain": {
       "base": {
         "volume_24h_usdc": 0.0,
@@ -50,14 +50,14 @@
         "settlements_24h": 14,
         "unique_agents_24h": 1,
         "unique_sellers_24h": 1,
-        "volume_7d_usdc": 234.0155,
-        "settlements_7d": 413,
-        "unique_agents_7d": 46,
-        "unique_sellers_7d": 20,
+        "volume_7d_usdc": 233.8485,
+        "settlements_7d": 383,
+        "unique_agents_7d": 45,
+        "unique_sellers_7d": 19,
         "named_pct_7d": 0.6,
         "observed_span_days": 7.0,
-        "rate_per_day_usdc": 33.4308,
-        "rate_per_day_settlements": 59.0
+        "rate_per_day_usdc": 33.4069,
+        "rate_per_day_settlements": 54.71
       }
     }
   },
@@ -600,26 +600,10 @@
       "date": "2026-12-26",
       "volume_24h_usdc": 0.036,
       "settlements_24h": 14,
-      "rate_per_day_usdc": 33.4308
+      "rate_per_day_usdc": 33.4069
     }
   ],
   "buffer": [
-    {
-      "id": "2DdxGeNX4Sou13qCXSeg4CFqEpu9jW4eVmR2dJ7pm6kCJJf7qzNxbzNVaV5TnEiwkDNGZKpme2izjxJkXYEM78E4-0",
-      "ts": "2026-12-12T01:36:13+00:00",
-      "payer": "9VaAPD1CPE4i8pquaRwE7LvZXMmvGdgffD4Q8xJgaQRu",
-      "seller": "FSnwAPTNNSxqnR8MtuNrtwLkyYusZ4hncp684HxYpdLb",
-      "amount": 0.002,
-      "chain": "solana"
-    },
-    {
-      "id": "25PsPT1LrCqbSC1iK6mKNwBBcCQX95BEvKks6jP3GLXCDP4Ku79mh2p7ZvfRQJ6QMSYJYMB84gQVgomQmfhRJerQ-0",
-      "ts": "2026-12-12T01:36:33+00:00",
-      "payer": "9VaAPD1CPE4i8pquaRwE7LvZXMmvGdgffD4Q8xJgaQRu",
-      "seller": "GFpLvocNdEjnSsLH3VJQL6wGcjGxTbUBrj6fqN3Qe1Gs",
-      "amount": 0.001,
-      "chain": "solana"
-    },
     {
       "id": "4Czu3FQgmgP6JCKXrdhWcV2VjMQrFAUQ7CPvcQ9sggho4mqCysc7ewpJVNut9NERKyHkGFV1utYZ7sVwiLVEbhef-0",
       "ts": "2026-12-12T08:24:38+00:00",
