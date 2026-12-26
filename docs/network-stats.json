@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-25T21:15:20.629108+00:00",
+  "updated_at": "2026-12-26T01:29:40.364984+00:00",
   "chains": [
     "base",
     "solana"
   ],
   "source": "coinbase facilitators (base via blockscout) + x402 facilitators (solana via rpc)",
   "facilitators": {
-    "base": 1,
+    "base": 12,
     "solana": 4
   },
   "note": "Base = Coinbase facilitators via Blockscout; Solana = known x402 facilitators via public RPC (best-effort, rate-limited, smaller sample). A floor, not a census. Rates are trailing, dedup by settlement id.",
   "run": {
     "scanned_tx_base": 0,
-    "scanned_tx_solana": 0,
-    "legs_seen": 0,
-    "new_settlements": 0,
-    "buffer_size": 810
+    "scanned_tx_solana": 15,
+    "legs_seen": 14,
+    "new_settlements": 14,
+    "buffer_size": 823
   },
   "derived": {
-    "volume_24h_usdc": 0.0365,
-    "settlements_24h": 15,
-    "unique_agents_24h": 2,
+    "volume_24h_usdc": 0.036,
+    "settlements_24h": 14,
+    "unique_agents_24h": 1,
     "unique_sellers_24h": 1,
-    "volume_7d_usdc": 284.3206,
-    "settlements_7d": 425,
-    "unique_agents_7d": 49,
-    "unique_sellers_7d": 21,
+    "volume_7d_usdc": 234.0155,
+    "settlements_7d": 413,
+    "unique_agents_7d": 46,
+    "unique_sellers_7d": 20,
     "named_pct_7d": 0.6,
     "observed_span_days": 7.0,
-    "rate_per_day_usdc": 40.6172,
-    "rate_per_day_settlements": 60.71,
+    "rate_per_day_usdc": 33.4308,
+    "rate_per_day_settlements": 59.0,
     "by_chain": {
       "base": {
         "volume_24h_usdc": 0.0,
@@ -46,28 +46,22 @@
         "rate_per_day_settlements": 0.0
       },
       "solana": {
-        "volume_24h_usdc": 0.0365,
-        "settlements_24h": 15,
-        "unique_agents_24h": 2,
+        "volume_24h_usdc": 0.036,
+        "settlements_24h": 14,
+        "unique_agents_24h": 1,
         "unique_sellers_24h": 1,
-        "volume_7d_usdc": 284.3206,
-        "settlements_7d": 425,
-        "unique_agents_7d": 49,
-        "unique_sellers_7d": 21,
+        "volume_7d_usdc": 234.0155,
+        "settlements_7d": 413,
+        "unique_agents_7d": 46,
+        "unique_sellers_7d": 20,
         "named_pct_7d": 0.6,
         "observed_span_days": 7.0,
-        "rate_per_day_usdc": 40.6172,
-        "rate_per_day_settlements": 60.71
+        "rate_per_day_usdc": 33.4308,
+        "rate_per_day_settlements": 59.0
       }
     }
   },
   "history": [
-    {
-      "date": "2026-09-27",
-      "volume_24h_usdc": 51.5567,
-      "settlements_24h": 641,
-      "rate_per_day_usdc": 73.9777
-    },
     {
       "date": "2026-09-28",
       "volume_24h_usdc": 40.1517,
@@ -601,17 +595,15 @@
       "volume_24h_usdc": 0.0365,
       "settlements_24h": 15,
       "rate_per_day_usdc": 40.6172
+    },
+    {
+      "date": "2026-12-26",
+      "volume_24h_usdc": 0.036,
+      "settlements_24h": 14,
+      "rate_per_day_usdc": 33.4308
     }
   ],
   "buffer": [
-    {
-      "id": "2yYFHsixh28jnrpkAgSTET2THt8BzV8qvKs5xg5DrvoJAQEFCQ9j92ixH1koehof2A92NKkVTf6N2cd7Lysv2gnY-0",
-      "ts": "2026-12-11T21:46:33+00:00",
-      "payer": "CKnD5Fq15Jv7chDhhyXXgZ5GckdScW27kwbHFBvuptvC",
-      "seller": "J79PfB4V9mbNRD6XrWLGAPCQhB1htX4KW5gMYUgddtNV",
-      "amount": 0.001,
-      "chain": "solana"
-    },
     {
       "id": "2DdxGeNX4Sou13qCXSeg4CFqEpu9jW4eVmR2dJ7pm6kCJJf7qzNxbzNVaV5TnEiwkDNGZKpme2izjxJkXYEM78E4-0",
       "ts": "2026-12-12T01:36:13+00:00",
@@ -7079,6 +7071,118 @@
     {
       "id": "4qFtHid7vsV33stDaZF86yq5VNQ23Cz7FTrYWgDMojMgzHXsZ1pyzJmQYuDWAY9kuJFeURLzPyJjVLR1jAsevkJ7-0",
       "ts": "2026-12-24T21:38:39+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "67cMHko9nRJKB4qUhgqZaP1CNmkkAEh1xte5GrfL2kvYEx6t6dz7YbwBaCMibEbq6LmQg6FBiQvbJ7UjwMajZ5Ym-0",
+      "ts": "2026-12-26T01:12:44+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "5EJVGU4ohBbg4Z9oYvANEU8wxnn3Stck7pjvomH4TY47CcyUCpXFCx4zGpFTqkuhNaXP4Ckh9kj1Rs6CGqZj2zHQ-0",
+      "ts": "2026-12-26T01:14:00+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "3e13BwKjNdnrFUjXcTdN3C3Yixc7TqpdYHfMiqnoNhnmPCGFAtKYWvqcybzhFkAGpF6y29Wowyo3teHQqCSjBFsk-0",
+      "ts": "2026-12-26T01:15:15+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "4Vk3LitLbcAXzgMwQWVYet9xnKLUQK5FfmsNg4htjZB741YzbGjxJ6eEYSURCn8jpsfFpJRkdjuMV9RwYsDVCnf-0",
+      "ts": "2026-12-26T01:16:29+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "2ndcwWfk48DegmiQDw6swTRr5cZxSPKJLGifaKRnedTgBTZYtyXfvWwur4pztpF4c91FmBu4GdUooz3jKc9GysjB-0",
+      "ts": "2026-12-26T01:17:45+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "avg7ndtUDTStTPNkjGvxk4VCcBpxCrarX3RSswiL7UKAnUEZMq3XZqsnbZDBaPz7nEwCy2iyFTphWneH7zWqpP5-0",
+      "ts": "2026-12-26T01:19:00+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "5zXHaBW55nZi5wgPr1u5mvyg44VLKJ9gJmrEfU77GUhcVicmvjSXK2gwN5BuZ3iLVcswGBaYYBYR5ZFHhPWBzJRB-0",
+      "ts": "2026-12-26T01:20:16+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "UQvueBuFAMSt8nJM5piPsUFiLwwaTFLCwbadSoS89BzkQpsFFHSqfxJJPCwgsgrHCE6U7qpjqL4MqwhujH5ymdi-0",
+      "ts": "2026-12-26T01:21:30+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "4EjECRvHkBMvQfUUi7t5BRvyW92ufmiGgUuizdnpoUPZztbymT9QpF86Fxj4LsCk8JJUcSDiogqxfA8t4g8gavFu-0",
+      "ts": "2026-12-26T01:22:48+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "49XyQJ9WAxrmpMy4dE4J8Q1TeS2icT1igYtCVecNu2fAofv5VTdL96gn8ut8P7xiSHthh1ggkARrnQtyp3E5C1E2-0",
+      "ts": "2026-12-26T01:24:04+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "4c5i63ZhNSbqs36bu22atBH88SDGyYJfso67gD7RAJhpSY8Rtgv3v84yACA5F8jXWDJHBqhuq9pv25tX2VsoDCTP-0",
+      "ts": "2026-12-26T01:25:25+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "4At5TnJsVcHzt7AqN4HNsaJvVL5qYjW1QFWbF1LdGJTLAbn8CK2yGxZsHa5VVUUkJvXQgsxkVQ2ZbYwhyuFYSK4z-0",
+      "ts": "2026-12-26T01:26:39+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "4VoMHyXT3QGsCxTo2hF2inTCtcsWyqH9dpfkDyoK8CixMWk8fGjVjnT5tK9JgcuTS1oJCrc5VsWRDEx5rKGWQoSP-0",
+      "ts": "2026-12-26T01:27:57+00:00",
+      "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
+      "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
+      "amount": 0.002568,
+      "chain": "solana"
+    },
+    {
+      "id": "4HKBpQ61eSRgcGkTh55V5R5VZUdVdBCQWNAsV1djLuR3QcxDc2qUU2ZNoZ79g47B2hQNNMvEHJdWh2foUvLLU2kb-0",
+      "ts": "2026-12-26T01:29:16+00:00",
       "payer": "9kHPGfxioynZJW4FgaJ3ntLEMQ7Ke9NXBYV81pEUwnrL",
       "seller": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
       "amount": 0.002568,
